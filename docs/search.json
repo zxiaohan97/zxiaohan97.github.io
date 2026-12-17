@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "posts/one-more-test/index.html",
+    "href": "posts/one-more-test/index.html",
+    "title": "What is one more test worth?",
+    "section": "",
+    "text": "Suppose I have one test left and want to estimate two unknown binary states. Should I measure one state directly, or spend my last test on a clue that could tell me something about both?"
+  },
+  {
+    "objectID": "posts/one-more-test/index.html#a-shared-clue",
+    "href": "posts/one-more-test/index.html#a-shared-clue",
+    "title": "What is one more test worth?",
+    "section": "A shared clue",
+    "text": "A shared clue\nLet \\(Z\\) be a fair coin. Given \\(Z\\), two binary states \\(X_1\\) and \\(X_2\\) are independent, and each agrees with \\(Z\\) with probability \\(0.9\\). Initially, either state has probability \\(1/2\\) of being one.\nI measure uncertainty by averaging the posterior variances of the two states. With information \\(D\\), write \\(p_i=P(X_i=1\\mid D)\\). The uncertainty is\n\\[\nU(D)=\\frac{1}{2}\\sum_{i=1}^{2}p_i(1-p_i).\n\\]\nBefore observing anything, \\(U=0.25\\). Now compare two choices.\nObserve the clue. If I learn \\(Z\\) exactly, each state has posterior variance \\(0.9\\times 0.1=0.09\\). The average is 0.09.\nTest one state. Suppose the direct test reports \\(X_1\\) incorrectly with probability \\(0.2\\), independently of the other variables. Given a positive result, the posterior probability that \\(X_1=1\\) is \\(0.8\\). The probability that \\(Z=1\\) is \\(0.9(0.8)+0.1(0.2)=0.74\\), so the probability that \\(X_2=1\\) is \\(0.9(0.74)+0.1(0.26)=0.692\\). By symmetry, a negative result gives the same variances. Their average is\n\\[\n\\frac{0.8(0.2)+0.692(0.308)}{2}\\approx 0.187.\n\\]\nWhat if the direct test were perfect? Then the first variance would vanish and the second would be \\(0.82(0.18)\\). The average would be 0.0738, enough to reverse the decision."
+  },
+  {
+    "objectID": "posts/one-more-test/index.html#from-two-people-to-a-network",
+    "href": "posts/one-more-test/index.html#from-two-people-to-a-network",
+    "title": "What is one more test worth?",
+    "section": "From two people to a network",
+    "text": "From two people to a network\nIn my network testing project, an observation can update estimates for many people. The greedy policy averages over the possible answers to each candidate test and chooses the one that leaves the least expected uncertainty. The little coin model above illustrates that calculation.\nIn one experiment, I compared this approach with a contact-tracing baseline on 50 synthetic eight-node trees. At the highest social correlation, everyone shares the same behavioral state. The greedy policy needed 2.00 tests on average to reach the target, compared with 4.38 for contact tracing. The experiment deliberately makes the shared clue useful. You can see how the comparison changes as correlation falls in the results table.\n← All posts"
+  },
+  {
+    "objectID": "photography.html",
+    "href": "photography.html",
+    "title": "Photography",
+    "section": "",
+    "text": "Astrophotography Atmospheric optics Travel"
+  },
+  {
+    "objectID": "photography.html#night-sky",
+    "href": "photography.html#night-sky",
+    "title": "Photography",
+    "section": "Astrophotography",
+    "text": "Astrophotography\n\n\n\n\nStar trails over Batsto Village · New Jersey, December 2026\n\n\n\n\n\nFifteen meteor trails · New Jersey, December 2026\n\n\n\nHow 531 exposures became a star trail photograph · 中文 →"
+  },
+  {
+    "objectID": "photography.html#optics",
+    "href": "photography.html#optics",
+    "title": "Photography",
+    "section": "Atmospheric optics",
+    "text": "Atmospheric optics\n\n\n\n\nA sundog between the trees · December 2026\n\n\n\n\n\nLunar halo over the city · December 2024"
+  },
+  {
+    "objectID": "photography.html#travel",
+    "href": "photography.html#travel",
+    "title": "Photography",
+    "section": "Travel",
+    "text": "Travel\n\n\n\n\nAfter sunset · Manhattan, July 2024\n\n\n\n\n\nFirst blossoms · Fairmount Park, Philadelphia, March 2024"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "\nXiaohan Zhang\n",
+    "section": "",
+    "text": "Philadelphia, PA\n\nXiaohan Zhang\n\nPhD candidate in Electrical and Systems EngineeringUniversity of Pennsylvania\nI use Bayesian inference and optimization to make decisions on networks. I study which observation to collect next, when to intervene, and how much communication a distributed algorithm needs.\nI’m looking for applied science and optimization roles where I can build models and test decision algorithms in simulation.\n\nRésumé ↓ Email GitHub LinkedIn\n\n\n\n\nThe Geminids over Batsto Village, NJ ↗\n\n\n\n\nSelected projects\n\n\n\nBayesian testing on coupled networks\nWhen tests are scarce, can a noisy observation of someone’s behavior tell us more than a direct test? I built a Python toolkit that updates individual risk estimates and selects the next test by its expected reduction in uncertainty.\nOn 50 simulated eight-node trees with fully correlated behavior, the policy needed 2.00 tests on average, compared with 4.38 for contact tracing, to reach the same uncertainty target.\nCode and experiments ↗ How the policy works →\n\n\nWhen should testing start and stop?\nI study how the best testing schedule changes when a budget limits either the testing rate per person or the total number of tests per unit time. Using optimal control and numerical simulations, I identify conditions under which a single switch from full testing to no testing is optimal.\nOngoing research with Shirin Saeedi Bidokhti and Saswati Sarkar\n\n\n\n\n\nPublications\n\n\nNeurIPS 2022\n\nRevisiting Optimal Convergence Rate for Smooth and Non-convex Stochastic Decentralized Optimization ↗\nKun Yuan, Xinmeng Huang, Yiming Chen, Xiaohan Zhang, Yingya Zhang, Pan Pan\nI developed a ring-lattice construction for proving lower bounds on how fast distributed learning algorithms can converge under communication constraints.\n\n\n\n\n\nEducation\n\n\n\nUniversity of Pennsylvania 2021 – present\nPhD candidate in Electrical and Systems Engineering\nAdvisor · Saswati Sarkar\n\n\nUniversity of Pennsylvania 2019 – 2021\nMSE in Electrical Engineering"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Blog\nMathematics, computing, and life outside the lab. 数学、技术与生活随笔。\n\n\n\n\n\nDec 17, 2026\n\n\n\n拍了 89 分钟的星轨，为什么只曝光了 71 分钟？\n\n\n从巴茨托村的 531 张照片里，找出星轨上那道比别处更宽的缝。\n\n\nPhotography · Life · 中文\n\n\n\n\n\nDec 17, 2026\n\n\n\nWhat is one more test worth?\n\n\nA two-person example of why the most informative observation can be an indirect one.\n\n\nMathematics · Computing · English\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/batsto/index.html",
+    "href": "posts/batsto/index.html",
+    "title": "拍了 89 分钟的星轨，为什么只曝光了 71 分钟？",
+    "section": "",
+    "text": "12 月 12 日晚上，我在新泽西州的巴茨托村架好相机，等双子座流星雨。第一张从 23 点 14 分 22 秒开始，拍完最后一张已经是第二天的 0 点 43 分 15 秒了。前后接近 89 分钟。"
+  },
+  {
+    "objectID": "posts/batsto/index.html#快门关着的时间",
+    "href": "posts/batsto/index.html#快门关着的时间",
+    "title": "拍了 89 分钟的星轨，为什么只曝光了 71 分钟？",
+    "section": "快门关着的时间",
+    "text": "快门关着的时间\n相机每隔 10 秒开始拍一张，每张曝光 8 秒。531 张的总曝光时间是 \\(531 \\times 8 = 4248\\) 秒，也就是 70 分 48 秒。把照片接成星轨，恒星在快门关着的那两秒里走过的路，就成了一小段空白。\n但把这 530 个间隔都按两秒计算，总时长仍然差了 25 秒。\n翻回拍摄记录，最可疑的地方在午夜前。第 3795 帧从 23 点 59 分 22 秒拍到 30 秒，下一张直到 57 秒才开始。两张之间足足空了 27 秒，刚好多出 25 秒。文件编号连续，至于相机当时为什么停了一下，我没有记录。"
+  },
+  {
+    "objectID": "posts/batsto/index.html#同一晚的两张照片",
+    "href": "posts/batsto/index.html#同一晚的两张照片",
+    "title": "拍了 89 分钟的星轨，为什么只曝光了 71 分钟？",
+    "section": "同一晚的两张照片",
+    "text": "同一晚的两张照片\n星轨记录了恒星走过的弧线。合成流星时，我又把不同时间拍下的星空对齐，让恒星尽量回到同一个位置。这样就能看清那些只出现了一瞬间的亮线各自指向哪里。\n\n\n\n从当晚的照片里选出的 15 道流星轨迹。\n\n\n把这 15 道亮线反向延长，其中 13 道的方向与双子座流星雨相符。另两道我也留在了照片里。它们和双子座的流星出现在同一晚，来处却未必相同。\n查看摄影集 → · 返回博客"
+  }
+]

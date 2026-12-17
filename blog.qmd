@@ -1,0 +1,21 @@
+---
+pagetitle: Blog
+description: "Essays in English and Chinese on mathematics, computing and everyday life."
+listing:
+  id: essays
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  template: _essays.ejs
+  date-format: "MMM D, YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.page-head}
+# Blog
+
+Mathematics, computing, and life outside the lab. [数学、技术与生活随笔。]{lang="zh-CN"}
+:::
+
+::: {#essays}
+:::

@@ -1,0 +1,39 @@
+---
+pagetitle: Photography
+description: "Photographs of the night sky, atmospheric optics, and places along the way."
+lightbox:
+  match: auto
+  loop: true
+---
+
+::: {.page-head}
+# Photography
+
+[Astrophotography](#night-sky) [Atmospheric optics](#optics) [Travel](#travel)
+:::
+
+## Astrophotography {#night-sky .gallery-title}
+
+::: {.pair}
+![**Star trails over Batsto Village** · New Jersey, December 2026](assets/photos/trails.webp){group="sky" fig-alt="Star trails curve around the north celestial pole over a clearing in the woods."}
+
+![**Fifteen meteor trails** · New Jersey, December 2026](assets/photos/meteors.webp){group="sky" fig-alt="A composite of fifteen meteor trails in a star field during the Geminids."}
+:::
+
+[How 531 exposures became a star trail photograph · 中文 →](posts/batsto/index.qmd){.photo-note}
+
+## Atmospheric optics {#optics .gallery-title}
+
+::: {.pair}
+![**A sundog between the trees** · December 2026](assets/photos/sundog.webp){group="optics" loading="lazy" fig-alt="A small patch of rainbow light shines in high clouds between bare branches."}
+
+![**Lunar halo over the city** · December 2024](assets/photos/moon-halo.webp){group="optics" loading="lazy" fig-alt="A faint circle of light around the Moon above a curved city skyline."}
+:::
+
+## Travel {#travel .gallery-title}
+
+::: {.pair}
+![**After sunset** · Manhattan, July 2024](assets/photos/manhattan.webp){group="places" loading="lazy" fig-alt="Traffic under the last strip of pink sky between Manhattan buildings."}
+
+![**First blossoms** · Fairmount Park, Philadelphia, March 2024](assets/photos/spring.webp){group="places" loading="lazy" fig-alt="White blossoms hanging over still water in Fairmount Park."}
+:::

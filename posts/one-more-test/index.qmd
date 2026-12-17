@@ -1,0 +1,39 @@
+---
+title: "What is one more test worth?"
+date: 2026-12-17
+lang: en
+categories: [Mathematics, Computing, English]
+description: "A two-person example of why the most informative observation can be an indirect one."
+---
+
+Suppose I have one test left and want to estimate two unknown binary states. Should I measure one state directly, or spend my last test on a clue that could tell me something about both?
+
+## A shared clue
+
+Let $Z$ be a fair coin. Given $Z$, two binary states $X_1$ and $X_2$ are independent, and each agrees with $Z$ with probability $0.9$. Initially, either state has probability $1/2$ of being one.
+
+I measure uncertainty by averaging the posterior variances of the two states. With information $D$, write $p_i=P(X_i=1\mid D)$. The uncertainty is
+
+$$
+U(D)=\frac{1}{2}\sum_{i=1}^{2}p_i(1-p_i).
+$$
+
+Before observing anything, $U=0.25$. Now compare two choices.
+
+**Observe the clue.** If I learn $Z$ exactly, each state has posterior variance $0.9\times 0.1=0.09$. The average is **0.09**.
+
+**Test one state.** Suppose the direct test reports $X_1$ incorrectly with probability $0.2$, independently of the other variables. Given a positive result, the posterior probability that $X_1=1$ is $0.8$. The probability that $Z=1$ is $0.9(0.8)+0.1(0.2)=0.74$, so the probability that $X_2=1$ is $0.9(0.74)+0.1(0.26)=0.692$. By symmetry, a negative result gives the same variances. Their average is
+
+$$
+\frac{0.8(0.2)+0.692(0.308)}{2}\approx 0.187.
+$$
+
+What if the direct test were perfect? Then the first variance would vanish and the second would be $0.82(0.18)$. The average would be **0.0738**, enough to reverse the decision.
+
+## From two people to a network
+
+In my [network testing project](https://github.com/zxiaohan97/coupled-network-testing), an observation can update estimates for many people. The greedy policy averages over the possible answers to each candidate test and chooses the one that leaves the least expected uncertainty. The little coin model above illustrates that calculation.
+
+In one experiment, I compared this approach with a contact-tracing baseline on 50 synthetic eight-node trees. At the highest social correlation, everyone shares the same behavioral state. The greedy policy needed 2.00 tests on average to reach the target, compared with 4.38 for contact tracing. The experiment deliberately makes the shared clue useful. You can see how the comparison changes as correlation falls in the [results table](https://github.com/zxiaohan97/coupled-network-testing/blob/main/figures/selected_results/tree/tree_budget_gain_summary.csv).
+
+[← All posts](../../blog.qmd)

@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - blog.qmd
+    - photography.qmd
+    - posts/*/index.qmd
+  resources:
+    - assets/
+
+website:
+  title: "Xiaohan Zhang"
+  description: "Xiaohan Zhang studies Bayesian inference, optimization and control at the University of Pennsylvania. Research, essays and photography."
+  search: false
+  draft-mode: gone
+  favicon: assets/orbit.svg
+  navbar:
+    title: false
+    logo: assets/orbit.svg
+    logo-alt: "Xiaohan Zhang · Home"
+    collapse: false
+    right:
+      - href: index.qmd
+        text: Home
+      - href: blog.qmd
+        text: Blog
+      - href: photography.qmd
+        text: Photography
+  page-footer:
+    left: "© Xiaohan Zhang"
+    right:
+      - text: Email
+        href: mailto:zxiaohan@engineering.upenn.edu
+      - text: GitHub
+        href: https://github.com/zxiaohan97
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/xiaohan-zhang-050b231b2/
+
+format:
+  html:
+    theme: default
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    page-layout: full
+    html-math-method: mathjax
+    link-external-newwindow: false
+    smooth-scroll: false
+execute:
+  enabled: false

@@ -1,0 +1,86 @@
+---
+pagetitle: "Xiaohan Zhang"
+description: "PhD candidate at Penn working on decision-making under uncertainty, Bayesian inference on networks and optimal control."
+---
+
+::::: {.intro}
+:::: {.profile}
+
+[Philadelphia, PA]{.place}
+
+<h1 class="name">Xiaohan Zhang</h1>
+
+[PhD candidate in Electrical and Systems Engineering<br>University of Pennsylvania]{.affiliation}
+
+I use Bayesian inference and optimization to make decisions on networks. I study which observation to collect next, when to intervene, and how much communication a distributed algorithm needs.
+
+I’m looking for applied science and optimization roles where I can build models and test decision algorithms in simulation.
+
+::: {.contact-links}
+[Résumé ↓](assets/Xiaohan-Zhang-Resume.pdf){.resume-link download="Xiaohan-Zhang-Resume.pdf"} [Email](mailto:zxiaohan@engineering.upenn.edu) [GitHub](https://github.com/zxiaohan97) [LinkedIn](https://www.linkedin.com/in/xiaohan-zhang-050b231b2/)
+:::
+::::
+
+::: {.print}
+[![](assets/photos/trails-small.webp){fig-alt="Star trails and meteors over Batsto Village" width="960" height="639"}](photography.qmd#night-sky)
+
+[The Geminids over Batsto Village, NJ ↗](photography.qmd#night-sky)
+:::
+:::::
+
+::::: {.band}
+<h2 id="projects">Selected projects</h2>
+
+:::: {.entries}
+::: {.entry}
+### Bayesian testing on coupled networks
+
+When tests are scarce, can a noisy observation of someone’s behavior tell us more than a direct test? I built a Python toolkit that updates individual risk estimates and selects the next test by its expected reduction in uncertainty.
+
+On 50 simulated eight-node trees with fully correlated behavior, the policy needed **2.00 tests on average**, compared with **4.38** for contact tracing, to reach the same uncertainty target.
+
+[Code and experiments ↗](https://github.com/zxiaohan97/coupled-network-testing)  [How the policy works →](posts/one-more-test/index.qmd)
+:::
+
+::: {.entry}
+### When should testing start and stop?
+
+I study how the best testing schedule changes when a budget limits either the testing rate per person or the total number of tests per unit time. Using optimal control and numerical simulations, I identify conditions under which a single switch from full testing to no testing is optimal.
+
+[Ongoing research with Shirin Saeedi Bidokhti and Saswati Sarkar]{.detail}
+:::
+::::
+:::::
+
+:::: {.band}
+<h2 id="publications">Publications</h2>
+
+::: {.entries}
+[NeurIPS 2022]{.venue}
+
+### [Revisiting Optimal Convergence Rate for Smooth and Non-convex Stochastic Decentralized Optimization ↗](https://proceedings.neurips.cc/paper_files/paper/2022/hash/ec045a5ca2d8cfc528591b4c34296370-Abstract-Conference.html)
+
+Kun Yuan, Xinmeng Huang, Yiming Chen, **Xiaohan Zhang**, Yingya Zhang, Pan Pan
+
+I developed a ring-lattice construction for proving lower bounds on how fast distributed learning algorithms can converge under communication constraints.
+:::
+::::
+
+::::: {.band}
+<h2 id="education">Education</h2>
+
+:::: {.entries .degrees}
+::: {.degree}
+**University of Pennsylvania** [2021 – present]{.years}
+
+PhD candidate in Electrical and Systems Engineering  
+Advisor · Saswati Sarkar
+:::
+
+::: {.degree}
+**University of Pennsylvania** [2019 – 2021]{.years}
+
+MSE in Electrical Engineering
+:::
+::::
+:::::
